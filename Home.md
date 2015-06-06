@@ -27,4 +27,4 @@ Please describe the pros and cons of the tools in [free-cookie-law-tools.md](htt
 
 **Cons**
 * On mobile devices the banner covers the entire screen
-* not currently developed
+* Not currently developed
